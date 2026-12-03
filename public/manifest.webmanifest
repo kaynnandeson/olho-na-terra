@@ -1,0 +1,19 @@
+{
+  "name": "Olho na Terra — Gestão Rural Offline-First",
+  "short_name": "Olho na Terra",
+  "description": "Sistema PWA Offline-First para gestão de propriedades rurais, mapa 2D, rebanho, uso do solo, chuvas e relatórios.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a1610",
+  "theme_color": "#0f2017",
+  "orientation": "portrait-primary",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
